@@ -1,0 +1,7 @@
+department,record_id,business_name,address,pincode,gstin,pan
+Shops,SH001,ABC Traders,Bangalore Industrial Area,560058,29ABCDE1234F1Z5,ABCDE1234F
+Factories,FA001,ABC Traders Pvt Ltd,Bengaluru Industrial Area,560058,29ABCDE1234F1Z5,ABCDE1234F
+Labour,LB001,XYZ Manufacturing,Mysore Road Bangalore,560026,29XYZAB5678L1Z2,XYZAB5678L
+Pollution,PL001,XYZ Manufacturing Pvt Ltd,Mysore Rd Bengaluru,560026,29XYZAB5678L1Z2,XYZAB5678L
+Shops,SH002,Delta Industries,Peenya Bangalore,560091,,
+Factories,FA002,Delta Indstries,Peenya Industrial Zone,560091,,
